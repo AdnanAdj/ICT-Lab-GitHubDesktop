@@ -7,6 +7,7 @@ Name: Eesa Khan
 Roll No: 01-135252-020
 
 -- Add your details below this line (dont remove, only add/append) --
-
+Name: Waleed Bin Khalid 
+Roll No: 261401009 
 Name: Muhammad Awais Malik
 Roll No: 01-135252-047
