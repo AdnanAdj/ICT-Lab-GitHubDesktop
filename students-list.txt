@@ -1,7 +1,6 @@
 # ICT Lab GitHub Desktop – Student List
 
 
- Name: Sawera Ashraf
 
 Name: Muhammad Murtaza
 
