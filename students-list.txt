@@ -1,5 +1,4 @@
 # ICT Lab GitHub Desktop – Student List
 
-
- Name: Sawera Ashraf
-Roll No: 261401009
+ Name: Ushnah Babar
+Roll No: 260401060
