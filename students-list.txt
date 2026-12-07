@@ -1,5 +1,2 @@
-# ICT Lab GitHub Desktop – Student List
-
-
- Name: Sawera Ashraf
-Roll No: 261401009
+Name: Muhammad Mahad
+Roll No: 260401017
