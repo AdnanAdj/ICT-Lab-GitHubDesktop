@@ -1,10 +1,5 @@
 # ICT Lab GitHub Desktop – Student List
 
 
-<<<<<<< HEAD
- Name: Asfandyar khan
-Roll No: 260401059
-=======
- Name:Asfandyar khan
-Roll No: 260401059
->>>>>>> c4546c18a9ce45b2f4b7b06e5c3191134a2cca7f
+Name: Asfandyar khan
+Reg:260401059
