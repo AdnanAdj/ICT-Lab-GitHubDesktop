@@ -1,7 +1,4 @@
 # ICT Lab GitHub Desktop – Student List
 
 
- Name: Muhammad Ibrahim
-Roll No: 261401044`
-
 Musfirah Maryum - 260401011
