@@ -1,5 +1,2 @@
-# ICT Lab GitHub Desktop – Student List
-
-
- Name: Muhammad Ibrahim
-Roll No: 261401044`
+Name:    Sarah Maryam
+Roll no: 260401015 
